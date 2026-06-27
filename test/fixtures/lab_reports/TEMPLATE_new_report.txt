@@ -1,0 +1,16 @@
+# TEMPLATE — copy this file and rename it following the convention:
+# {lab}_{panel}_{report_id}.txt
+#
+# Instructions:
+# 1. Enable OCR Debug Mode in the app (Settings → Developer Options → Show OCR text)
+# 2. Scan/upload your PDF
+# 3. Tap "Copy raw OCR" in the debug panel
+# 4. Paste the exact OCR output BELOW this comment block
+# 5. Delete these comment lines (lines starting with #)
+# 6. Add golden assertions in test/biomarker_parser_integration_test.dart
+#
+# IMPORTANT: Preserve every OCR artefact exactly as it appeared.
+# Do NOT fix typos like "PRSD" → "QRSD". The parser normalises these.
+# The test is verifying that normalisation works.
+
+[PASTE RAW OCR TEXT HERE]

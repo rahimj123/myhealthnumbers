@@ -1,0 +1,17 @@
+AGA KHAN UNIVERSITY HOSPITAL
+Department of Pathology and Laboratory Medicine
+Stadium Road, Karachi. Tel: 34930051 Ext. 1552
+
+Patient Name: TEST CHILD PATIENT
+Age/Sex: 35 Y / Male
+Registration: 30122023CG8272R
+Report Date: 30-DEC-2023
+
+GLUCOSE
+
+Test                        Result      Unit        Reference Range
+Plasma Glucose Fasting      94          mg/dl       65 - 100
+                                                    Pre-diabetic: 101 - 125
+                                                    Diabetic: > 125
+
+Reported by: Dr. A. Rehman

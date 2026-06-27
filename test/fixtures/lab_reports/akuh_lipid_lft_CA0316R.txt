@@ -1,0 +1,24 @@
+Medical Record # : 000-00-00
+Patient Name : TEST,ADULT PATIENT
+Age / Gender : 36Y / Female
+Tel: 34930051 Ext. 1552
+Specimen ID : 30122023:CA0316R
+Collected on : 30/12/2023
+
+[LIPID PROFILE]
+SERUM.CHOLESTEROL    160    mg/dl.
+SERUM.TRIGLYCERIDES    95    mg/dl
+SERUM HDL-CHOLESTEROL    40    mg/dl
+SERUM LDL CHOLESTEROL    110    mg/dl
+VLDL-CHOLESTROL    19    mg/dl
+
+[LIVER PROFILE (LFT)]
+SERUM TOTAL BILIRUBIN    0.4    mg/dl    (0.1-1.2)
+SERUM DIRECT BILIRUBIN    0.2    mg/dl    (0-0.2)
+S.INDIRECT BILIRUBIN    0.2    mg/dl    (0.1-0.8)
+SERUM GAMMA GT    13    IU/L
+SGPT (ALT)    30    IU/L
+SERUM ALK.PHOSPHATASE    92    IU/L    (45-129)
+SGOT (AST)    25    IU/L
+SERUM CALCIUM    8.8    mg/dl    (8.6-10.2)
+SERUM C-REACTIVE PROTEIN    2.49    mg/L    (0-14)

@@ -1,0 +1,38 @@
+AGA KHAN UNIVERSITY HOSPITAL
+Department of Pathology and Laboratory Medicine
+Stadium Road, Karachi. Tel: 34930051 Ext. 1552
+
+Patient Name: TEST CHILD PATIENT
+Age/Sex: 35 Y / Male
+Registration: 30122023CA0346R
+Report Date: 30-DEC-2023
+
+LIPID PROFILE
+
+Test                    Result      Unit        Reference Range
+Serum Cholesterol       193         mg/dl       Desirable: < 200
+Serum Triglycerides     155         mg/dl       Normal: < 150    Borderline: 150-199
+HDL Cholesterol         36          mg/dl       Male: > 40
+LDL Cholesterol         143         mg/dl       Optimal: < 100   Borderline: 130-159
+VLDL-CHOLESTROL         31          mg/dl
+
+LIVER FUNCTION TESTS
+
+Test                    Result      Unit        Reference Range
+Total Bilirubin         0.4         mg/dl       0.1 - 1.2
+Direct Bilirubin        0.2         mg/dl       0.0 - 0.2
+Indirect Bilirubin      0.2         mg/dl       0.1 - 0.9
+Total Protein           7.5         g/dl        6.6 - 8.7
+Serum Albumin           4.6         g/dl        3.5 - 5.0
+Gamma GT                35          IU/L        Male: < 65
+SGPT (ALT)              156         IU/L        < 40
+Alk. Phosphatase        70          IU/L        45 - 129
+SGOT (AST)              76          IU/L        < 40
+
+METABOLIC
+
+Test                    Result      Unit        Reference Range
+Serum Calcium           9.5         mg/dl       8.4 - 10.4
+C-Reactive Protein      1.54        mg/L        Low risk: < 1.0   Average: 1.0-3.0
+
+Reported by: Dr. A. Rehman

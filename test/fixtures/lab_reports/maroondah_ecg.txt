@@ -1,0 +1,28 @@
+12 lead EOG Report
+Maroondah Hospital
+Philips PageWriter TC50
+
+Patient: Test, ECG Patient
+DOB: 01/01/1980    Age: 35    Nale
+Ref. Dr: Dr M Campbell
+
+Acquisition: 14-Mar-2024 09:47
+Ventricular Rate          115    bpm
+Atrial Rate               115    bpm
+PRSD                       82    ms
+P-R Interval              143    ms
+Ote                       484    ms
+QT                    349, 484   ms
+P, Axis                    27    degrees
+R, Axis                    77    degrees
+T, Axis                    55    degrees
+QRS-T Angle                18    degrees
+P Axis--                   27    77    55
+QRS Axis 820
+
+Standa rd 12-Lead ECG
+
+Interpretation: Sinus Tachycardia
+Nonspecific ST and T-Wave Abnormality
+
+Confirmed by: Dr M. CAMPBE

@@ -1,0 +1,63 @@
+Laboratory: St Vincent's Pathology
+Patient: Test, Adult Patient
+DOB: 01/01/1980
+Collected: 23/09/2025
+
+Fasting Glucose
+Glucose(F) 4.7 mmol/L 3.0-5.4
+
+Full Blood Examination
+Hb 162 g/L 130-180
+WCC 4.1 x10^9/L 4.0-11.0
+Plat 260 x10^9/L 150-400
+ESR 2 mm/h <13
+HCT 0.49 l/l 0.40-0.54
+RCC 5.83 x10^12/L 4.60-6.20
+MCV 83 fl 80-98
+MCH 28 pg 27.0-32.0
+MCHC 333 g/L 310-350
+RDW 13.1 % 12.2-14.6
+Neut 1.8L x10^9/L 2.0-7.5
+Lymph 1.9 x10^9/L 1.0-4.0
+Mono 0.3 x10^9/L 0.2-0.8
+Eos 0.1 x10^9/L <0.4
+Baso 0.0 x10^9/L <0.2
+
+General Chemistry
+Na Conc'n 138 mmol/L 135-145
+Potassium 4.5 mmol/L 3.5-5.2
+Chloride 103 mmol/L 95-110
+TCO2 25 mmol/L 22-32
+Anion Gap 15 mmol/L 5-15
+Creatinine 88 umol/L 60-110
+eGFR >90 mL/min/1.73m2
+Urea 4.7 mmol/L 2.1-7.1
+Protein Tot 82H g/L 60-80
+Albumin 50 g/L 35-50
+ALP 76 U/L 30-110
+GGT 33 U/L 5-50
+ALT 69H U/L 5-40
+AST 43H U/L 5-35
+Bili Total 10 umol/L 1-20
+
+Lipid Panel
+Cholesterol 6.2H mmol/L <5.5
+HDLC 1.18 mmol/L >1.00
+Triglycer. 2.7H mmol/L <1.7
+LDLC 3.8H mmol/L <3.5
+Chol/HDLC 5.3H Ratio <4.5
+Non-HDLC 5.0H mmol/L <3.9
+
+CRP <5 mg/L <5
+APRI 0.47 <1.0
+
+TSH 3.38 uU/mL 0.35-4.94
+25(OH)VitD 52.0 nmol/L >50
+Ferritin 120 ug/L 30-300
+
+B12 304 pmol/L 140-650
+Ser Fol 33.8 nmol/L >7.0
+Active B12 43 pmol/L 23-100
+
+HbA1c NGSP 5.4 % 4.0-6.0
+HbA1c IFCC 35 mmol/mol 20-42

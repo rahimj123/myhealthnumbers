@@ -1,0 +1,10 @@
+Medical Record # : 000-00-00
+Patient Name : TEST,ADULT PATIENT
+Age / Gender : 36Y / Female
+Tel: 34930051 Ext. 1552
+Specimen ID : 30122023:CI0153R
+Collected on : 30/12/2023
+
+SERUM TSH    3.150    uIU/ml
+SERUM B12    370    pg/ml
+SERUM INSULIN    11.30    uIU/ml

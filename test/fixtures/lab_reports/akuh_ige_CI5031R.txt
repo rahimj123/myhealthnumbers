@@ -1,0 +1,10 @@
+Medical Record # : 000-00-00
+Patient Name : TEST,CHILD PATIENT
+Age / Gender : 2Y 6M / Male
+Tel: 34930051 Ext. 1552
+Specimen ID : 26092023:CI5031R
+Collected on : 26/09/2023
+
+IMMUNOLOGY
+
+SERUM IgE    520.00    IU/ml

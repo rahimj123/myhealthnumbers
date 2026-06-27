@@ -1,0 +1,76 @@
+name: myhealthnumbers
+description: Personal health biomarker tracking app with ECG analysis, OCR report scanning, and encrypted local storage.
+publish_to: none
+# Bump version code before each Play Store upload
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Production dependencies — vetted for Android API 23+ (2018+ devices)
+# Syncfusion removed: commercial license required + ~2 MB native layer.
+# Replaced with fl_chart (MIT, ~200 KB, zero native code).
+# file_picker moved from local path to pub.dev stable release.
+# http added for OpenMed PK API opt-in calls.
+# ─────────────────────────────────────────────────────────────────────────────
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── State management ──────────────────────────────────────────────────────
+  flutter_riverpod: ^2.5.0         # Lightweight, no code-gen required
+  get_it: ^8.3.0                   # Service locator
+  injectable: ^2.2.0               # DI annotation helpers
+
+  # ── Local storage (encrypted) ─────────────────────────────────────────────
+  sqflite_sqlcipher: ^3.4.0        # SQLCipher-encrypted SQLite (API 21+)
+  path_provider: ^2.0.15
+  path: ^1.9.0
+  flutter_secure_storage: ^9.2.4   # Android Keystore backed (API 23+)
+  encrypt: ^5.0.3                  # AES for manual encryption where needed
+
+  # ── Biometrics & auth ─────────────────────────────────────────────────────
+  local_auth: ^2.3.0               # Fingerprint / Face (API 23+)
+
+  # ── OCR & media ───────────────────────────────────────────────────────────
+  google_mlkit_text_recognition: ^0.15.1  # On-device OCR, bundled model
+  image_picker: ^1.1.2             # Camera + gallery (AGP 9 compatible)
+  file_picker:
+    path: third_party/file_picker  # Document picker — local copy patched for compileSdk 36
+  pdfx: ^2.9.2                     # PDF → image for OCR
+
+  # ── Charts — replaces Syncfusion ─────────────────────────────────────────
+  # fl_chart: MIT license, pure Dart, ~200 KB, no native layer, API 16+ safe.
+  fl_chart: ^0.69.0
+
+  # ── Navigation ────────────────────────────────────────────────────────────
+  go_router: ^7.0.0
+
+  # ── Networking (OpenMed PK API — opt-in only) ─────────────────────────────
+  http: ^1.2.2                     # Minimal HTTP client, no native code
+
+  # ── Notifications ─────────────────────────────────────────────────────────
+  flutter_local_notifications: ^18.0.1  # AGP 9 compatible
+
+  # ── Utilities ─────────────────────────────────────────────────────────────
+  share_plus: ^12.0.2
+  permission_handler: ^11.4.0
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  freezed_annotation: ^2.2.0
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.0
+  injectable_generator: ^2.2.0
+  json_serializable: ^6.7.0
+  freezed: ^2.3.0
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

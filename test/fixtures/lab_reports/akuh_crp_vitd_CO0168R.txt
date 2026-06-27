@@ -1,0 +1,9 @@
+Medical Record # : 000-00-00
+Patient Name : TEST,ADULT PATIENT
+Age / Gender : 35Y / Male
+Tel: 34930051 Ext. 1552
+Specimen ID : 30122023:CO0168R
+Collected on : 30/12/2023
+
+SERUM HIGH SENSITIVE CRP    2.30    mg/L
+SERUM 25-HYDROXY VITAMIN D    18.9    ng/ml

@@ -1,0 +1,27 @@
+AGA KHAN UNIVERSITY HOSPITAL
+Department of Pathology and Laboratory Medicine
+Stadium Road, Karachi. Tel: 34930051 Ext. 1552
+
+Patient Name: TEST CHILD PATIENT
+Age/Sex: 35 Y / Male
+Registration: 30122023CI0163R
+Report Date: 30-DEC-2023
+
+THYROID FUNCTION
+
+Test            Result      Unit        Reference Range
+Serum TSH       3.670       uIU/ml      0.4 - 4.0
+
+VITAMINS
+
+Test            Result      Unit        Reference Range
+Serum B12       484         pg/ml       Deficient: < 200
+                                        Insufficient: 200 - 300
+                                        Sufficient: > 300
+
+METABOLIC / ENDOCRINE
+
+Test                Result      Unit        Reference Range
+Serum Insulin       36.70       uIU/ml      Fasting: 2.6 - 24.9
+
+Reported by: Dr. A. Rehman
